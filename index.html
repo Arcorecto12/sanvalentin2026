@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>San Valentín 💖</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- START -->
+  <section id="start-screen" class="screen active">
+    <h1>Hola Glor,</h1>
+    <h3 style="padding-bottom: 1.5rem">Hice este Tinder de planes románticos<br>para organizar un Fin de Semana de San Valentín perfecto 💖</h3>
+    <p>Desliza a la derecha los que te gusten</p>
+    <button id="start-btn">Empezar</button>
+  </section>
+
+  <!-- SWIPE PLANES -->
+  <section id="swipe-screen" class="screen">
+    <div class="swipe-indicators">
+      <div class="indicator left">❌</div>
+      <div class="indicator right">💖</div>
+    </div>
+    <div class="card-container"></div>
+  </section>
+
+  <!-- RESUMEN -->
+  <section id="summary-screen" class="screen">
+    <h1>Elige 3 planes 💘</h1>
+    <p>Puedes escoger solo 3 de los que te gustaron</p>
+    <div id="summary-list"></div>
+    <button id="summary-btn">Haz click, aún falta una pregunta</button>
+  </section>
+
+  <!-- FINAL -->
+  <section id="final-screen" class="screen">
+    <div class="swipe-indicators">
+      <div class="indicator left">❌</div>
+      <div class="indicator right">💖</div>
+    </div>
+    <div class="card-container">
+      <div id="final-card" class="card">
+        <h1>¿Quieres ser mi<br>San Valentín? 💖</h1>
+        <p>Desliza a la derecha</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANES ELEGIDOS -->
+  <section id="chosen-plans-screen" class="screen">
+    <h1>¡Nuestros planes para San Valentín! 💕</h1>
+    <div id="chosen-plans-list"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
